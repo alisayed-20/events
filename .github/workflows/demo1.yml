@@ -10,7 +10,7 @@ on:
     branches:
       - master
       - "dev-*"
-    paths_ignore:
+    paths-ignore:
       - '.github/workflows/*'
 jobs:
   deploy:
